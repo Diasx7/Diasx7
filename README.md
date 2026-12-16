@@ -16,19 +16,19 @@ Estudo Ciência da Computação na UNA, em Uberlândia (MG). Faço sites e siste
 
 **Front-end**
 
-<img src="https://skillicons.dev/icons?i=react,ts,html,css,bootstrap" />
+<img src="https://skillicons.dev/icons?i=react,ts,html,css,bootstrap&theme=light" />
 
 **Back-end**
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,flask&theme=light" />
 
 **Banco de dados**
 
-<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase" />
+<img src="https://skillicons.dev/icons?i=mysql,postgres,supabase&theme=light" />
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,railway" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,railway&theme=light" />
 
 ## Contato
 
