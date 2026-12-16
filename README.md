@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:050D16,100:16263A&text=Jo%C3%A3o%20Pablo&fontSize=48&fontColor=C5F24A&fontAlignY=42&desc=Desenvolvedor%20full%20stack%20%C2%B7%20buscando%20est%C3%A1gio&descSize=18&descColor=B4C2D1&descAlignY=72" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=150&color=0:050D16,100:16263A&text=Jo%C3%A3o%20Pablo&fontSize=48&fontColor=C5F24A&fontAlignY=42&desc=React%20%C2%B7%20Node.js%20%C2%B7%20MySQL&descSize=18&descColor=B4C2D1&descAlignY=72" width="100%"/>
 
 ## Sobre mim
 
@@ -6,11 +6,23 @@ Estudo Ciência da Computação na UNA, em Uberlândia (MG). Faço sites e siste
 
 ## Projetos
 
-| Projeto | O que é | Feito com |
-|---|---|---|
-| [PesoMax](https://github.com/Diasx7/Pesomax) | Sistema de gestão de confinamento bovino: lotes, pesagens, GMD, custos e manejo | React, Node.js, Express e MySQL |
-| [Miau Miau](https://github.com/Diasx7/Site-miaumiau) · [ver site](https://miaumiaucontainer.vercel.app) | Site de uma hamburgueria com cardápio, cupons e painel administrativo | React, Supabase e Vercel |
-| [NoNetGym](https://github.com/Diasx7/NoNetGym) · [ver app](https://no-net-gym.vercel.app) | App de treino que funciona offline, com registro de exercícios e gráficos de evolução | Node.js, Express, MySQL e JavaScript |
+### [PesoMax](https://github.com/Diasx7/Pesomax)
+
+Sistema de gestão de confinamento bovino: lotes, pesagens, GMD, custos e manejo.
+
+`React` `Node.js` `Express` `MySQL`
+
+### [Miau Miau](https://github.com/Diasx7/Site-miaumiau)
+
+Site de uma hamburgueria com cardápio, cupons e painel administrativo. [Ver site](https://miaumiaucontainer.vercel.app)
+
+`React` `Supabase` `Vercel`
+
+### [NoNetGym](https://github.com/Diasx7/NoNetGym)
+
+App de treino que funciona offline, com registro de exercícios e gráficos de evolução. [Ver app](https://no-net-gym.vercel.app)
+
+`Node.js` `Express` `MySQL` `JavaScript`
 
 ## Tecnologias
 
