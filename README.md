@@ -28,7 +28,7 @@ Estudo Ciência da Computação na UNA, em Uberlândia (MG). Faço sites e siste
 
 **Ferramentas**
 
-<img src="https://skillicons.dev/icons?i=git,github,postman,vercel,railway&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,postman,vercel&theme=light" />
 
 ## Contato
 
