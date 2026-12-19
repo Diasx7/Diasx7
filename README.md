@@ -1,6 +1,6 @@
 <div align="center">
 
-
+👋 Oi, eu sou o João Pablo
 
 Ciência da Computação na UNA · Uberlândia, MG
 
