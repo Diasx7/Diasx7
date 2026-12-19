@@ -1,6 +1,9 @@
 <div align="center">
 
-👋 Oi, eu sou o João Pablo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=46&duration=2500&pause=1000&color=E6EDF3&center=true&vCenter=true&repeat=false&width=760&height=80&lines=Oi%2C+eu+sou+o+Jo%C3%A3o+Pablo+%F0%9F%91%8B">
+  <img alt="Oi, eu sou o João Pablo" src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=46&duration=2500&pause=1000&color=1F2328&center=true&vCenter=true&repeat=false&width=760&height=80&lines=Oi%2C+eu+sou+o+Jo%C3%A3o+Pablo+%F0%9F%91%8B">
+</picture>
 
 Ciência da Computação na UNA · Uberlândia, MG
 
